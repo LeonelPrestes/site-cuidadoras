@@ -8,6 +8,9 @@ export default {
   ],
   theme: {
     extend: {
+      backgroundImage:{
+        "my-image": "url('/Cuidadora_e_paciente.webp')",
+      },
       colors: {
         background: "var(--background)",
         foreground: "var(--foreground)",
