@@ -1,8 +1,9 @@
 // src/app/layout.tsx
 import React from "react";
-import Header from "./Components/Header/Header"; // Exemplo de componente
-import Footer from "./Components/Footer/Footer"; // Exemplo de componente
+import Footer from "./components/Footer"; // Exemplo de componente
 import "./globals.css"; // Importando estilos globais
+import Header from "./components/Header";
+import FloatingWhatsApp from "./components/FloatingWhatsApp";
 
 export default function RootLayout({
   children,
@@ -14,8 +15,8 @@ export default function RootLayout({
       <body>
         <Header />
 
-        {children}
-        
+        <main className="pt-36">{children}</main>
+        <FloatingWhatsApp />
         <Footer />
       </body>
     </html>

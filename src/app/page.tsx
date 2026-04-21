@@ -1,12 +1,5 @@
+import Content from "./components/Content/Content";
 
-
-
-export default function HomePage() {
-  return (
-    <div className="min-h-screen bg-white">
-
-    <h1>Page</h1>
-
-    </div>
-  );
+export default function Home() {
+  return <Content />;
 }
